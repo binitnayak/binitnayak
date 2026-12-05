@@ -19,12 +19,12 @@
 <text x="72" y="111" font-size="13.5" font-weight="700" fill="#fff">HTML</text>
 <text x="306" y="111" text-anchor="end" font-size="13.5" font-weight="800" fill="#e34c26">74%</text>
 <rect x="330" y="102" width="466" height="9" rx="4.5" fill="#fff" fill-opacity=".13"/>
-<rect x="330" y="102" width="345.1" height="9" rx="4.5" fill="#e34c26"><animate attributeName="width" from="0" to="345.1" dur="1s" fill="freeze"/></rect>
+<rect x="330" y="102" width="344.1" height="9" rx="4.5" fill="#e34c26"><animate attributeName="width" from="0" to="344.1" dur="1s" fill="freeze"/></rect>
 <circle cx="52" cy="138" r="5" fill="#4a8fd0"/>
 <text x="72" y="143" font-size="13.5" font-weight="700" fill="#fff">Python</text>
 <text x="306" y="143" text-anchor="end" font-size="13.5" font-weight="800" fill="#4a8fd0">12%</text>
 <rect x="330" y="134" width="466" height="9" rx="4.5" fill="#fff" fill-opacity=".13"/>
-<rect x="330" y="134" width="56.6" height="9" rx="4.5" fill="#4a8fd0"><animate attributeName="width" from="0" to="56.6" dur="1s" fill="freeze"/></rect>
+<rect x="330" y="134" width="56.5" height="9" rx="4.5" fill="#4a8fd0"><animate attributeName="width" from="0" to="56.5" dur="1s" fill="freeze"/></rect>
 <circle cx="52" cy="170" r="5" fill="#f37726"/>
 <text x="72" y="175" font-size="13.5" font-weight="700" fill="#fff">Jupyter Notebook</text>
 <text x="306" y="175" text-anchor="end" font-size="13.5" font-weight="800" fill="#f37726">8%</text>
@@ -39,6 +39,6 @@
 <text x="72" y="239" font-size="13.5" font-weight="700" fill="#fff">JavaScript</text>
 <text x="306" y="239" text-anchor="end" font-size="13.5" font-weight="800" fill="#f1e05a">2%</text>
 <rect x="330" y="230" width="466" height="9" rx="4.5" fill="#fff" fill-opacity=".13"/>
-<rect x="330" y="230" width="8.9" height="9" rx="4.5" fill="#f1e05a"><animate attributeName="width" from="0" to="8.9" dur="1s" fill="freeze"/></rect>
+<rect x="330" y="230" width="9.8" height="9" rx="4.5" fill="#f1e05a"><animate attributeName="width" from="0" to="9.8" dur="1s" fill="freeze"/></rect>
 <text x="846" y="270" text-anchor="end" font-size="10" fill="#ffffff" fill-opacity=".25" font-weight="600">@binitnayak</text>
 </svg>
